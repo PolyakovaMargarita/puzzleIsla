@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Puzzle Isle</title>
-  <meta name="description" content="Puzzle Isle — match-3 and island restoration. Privacy and support." />
+  <title>Puzzle Isle: Bip & Match 3</title>
+  <meta name="description" content="Puzzle Isle: Bip & Match 3 — offline match-3 puzzles with Bip the robot. Privacy Policy and Support." />
   <style>
     :root {
       --ink: #143B4A;
@@ -37,55 +37,76 @@
     }
     h1 {
       margin: 0 0 8px;
-      font-size: clamp(2rem, 6vw, 2.6rem);
+      font-size: clamp(1.8rem, 5.4vw, 2.45rem);
       letter-spacing: -0.03em;
-      line-height: 1.1;
+      line-height: 1.15;
     }
     .tagline { margin: 0 0 28px; color: var(--muted); font-weight: 600; }
-    .card {
+    .pages { display: grid; gap: 16px; }
+    a.card {
+      display: block;
       background: rgba(255, 255, 255, 0.82);
       border: 1px solid rgba(255, 255, 255, 0.7);
       border-radius: 22px;
       padding: 22px;
-      margin-bottom: 16px;
+      box-shadow: 0 10px 28px rgba(16, 74, 90, 0.1);
+      color: inherit;
+      text-decoration: none;
+    }
+    a.card:hover { border-color: var(--aqua-dark); }
+    h2 { margin: 0 0 8px; font-size: 1.2rem; }
+    p { margin: 0; }
+    .go {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--ocean);
+      font-weight: 700;
+    }
+    .contact {
+      margin-top: 16px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 22px;
+      padding: 22px;
       box-shadow: 0 10px 28px rgba(16, 74, 90, 0.1);
     }
-    h2 { margin: 0 0 10px; font-size: 1.05rem; }
-    p { margin: 0 0 10px; }
-    p:last-child { margin-bottom: 0; }
-    a {
+    .contact a {
       color: var(--ocean);
       font-weight: 700;
       text-decoration-thickness: 1.5px;
       text-underline-offset: 3px;
     }
-    nav a { display: inline-block; margin-right: 16px; margin-top: 6px; }
     footer { margin-top: 28px; color: var(--muted); font-size: 0.85rem; }
   </style>
 </head>
 <body>
   <main>
     <p class="brand">Puzzle Isle</p>
-    <h1>Puzzle Isle</h1>
-    <p class="tagline">Match-3 puzzles and dream island restoration — for iOS and Android.</p>
+    <h1>Puzzle Isle: Bip &amp; Match 3</h1>
+    <p class="tagline">Offline match-3 puzzles with Bip the robot. No in-app purchases.</p>
 
-    <section class="card">
-      <h2>Official pages</h2>
-      <p>Use these links in App Store Connect and Google Play Console.</p>
-      <nav>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./support.html">Support</a>
-      </nav>
-    </section>
+    <nav class="pages" aria-label="Official pages">
+      <a class="card" href="./privacy.html">
+        <h2>Privacy Policy</h2>
+        <p>What the app stores on your device, and how ads work.</p>
+        <span class="go">Open privacy policy</span>
+      </a>
+      <a class="card" href="./support.html">
+        <h2>Support</h2>
+        <p>Help, contact, and answers to common questions.</p>
+        <span class="go">Open support</span>
+      </a>
+    </nav>
 
-    <section class="card">
+    <section class="contact">
       <h2>Contact</h2>
       <p><a href="mailto:margaritka251289@gmail.com?subject=Puzzle%20Isle">margaritka251289@gmail.com</a></p>
     </section>
 
     <footer>
       Developer: Margarita Polyakova<br />
-      Last updated: 14 October 2026
+      App: Puzzle Isle: Bip &amp; Match 3 · version 1.1.1<br />
+      Last updated: 2 December 2026
     </footer>
   </main>
 </body>
